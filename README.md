@@ -1,0 +1,5 @@
+A collection of tools i use for my videos
+
+I am not 100% Sure if EmoteTimeline is safe so please use at own risk 
+
+THIS IS HEAVY WORK IN PROGRESS. IF YOU HAVE FOUND THIS PAGE SOMEHOW...PLS DISREGUARD UNLESS YOU ARE DESPERATE FOR THE THINGY I USE TO CHANGE SKIN/HAIR COLOUR OVER TIME
